@@ -1,33 +1,20 @@
 <div align="center">
 
-<!-- ═══════════════ BANNER ═══════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0a3d4a,35:14607a,65:1e7a5e,100:2e8b57&text=Ghulam%20Abbas%20Zafari&fontColor=ffffff&fontSize=50&fontAlignY=34&desc=Geoinformatics%20Engineer%20%C2%B7%20Earth%20Observation%20%C2%B7%20Geospatial%20Full-Stack&descAlignY=56&descSize=15&animation=fadeIn&fontAlign=50" width="100%" alt="header" />
+<img src="assets/hero.svg" width="100%" alt="Ghulam Abbas Zafari: Turning Satellite Pixels Into Decisions" />
 
-<!-- ═══════════════ ANIMATED TYPOGRAPHY ═══════════════ -->
-<br/>
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=28&duration=2800&pause=800&color=2E8B57&center=true&vCenter=true&width=900&height=45&lines=Turning+Satellite+Pixels+Into+Decisions" alt="headline" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff9f1c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-website-gaz.onrender.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ghulam-abbas-zafari-b94105248)
+[![Email](https://img.shields.io/badge/Email-0a3d4a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghalambabas.zafari@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=700&color=14607A&center=true&vCenter=true&width=900&height=35&lines=%E2%9F%A9+Remote+Sensing+%C3%97+Machine+Learning+%C3%97+Web+GIS;%E2%9F%A9+Landsat+%C2%B7+Sentinel+%C2%B7+MODIS+%E2%86%92+APIs+%E2%86%92+Live+Maps;%E2%9F%A9+MSc+Geoinformatics+Engineering+%E2%80%94+Politecnico+di+Milano" alt="subheadline" />
-
-<br/>
-
-<!-- ═══════════════ BADGE ROW ═══════════════ -->
-![Milan](https://img.shields.io/badge/Milan-Italy-0a3d4a?style=flat-square&logo=googlemaps&logoColor=white)
-![Languages](https://img.shields.io/badge/EN%20%C2%B7%20IT%20%C2%B7%20FA-14607a?style=flat-square)
 ![Open to work](https://img.shields.io/badge/Open%20to-EO%20%26%20GIS%20roles-2e8b57?style=flat-square)
+![Languages](https://img.shields.io/badge/EN%20%C2%B7%20IT%20%C2%B7%20FA-14607a?style=flat-square)
 ![Profile views](https://komarev.com/ghpvc/?username=zafariabbas68&style=flat-square&color=2e8b57&label=Profile+views)
-
-<br/>
-
-<!-- ═══════════════ QUICK LINKS ═══════════════ -->
-[**Portfolio**](https://personal-website-gaz.onrender.com) &nbsp;·&nbsp;
-[**LinkedIn**](https://linkedin.com/in/ghulam-abbas-zafari-b94105248) &nbsp;·&nbsp;
-[**Email**](mailto:ghalambabas.zafari@gmail.com)
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🌍 About
 
@@ -43,15 +30,20 @@ class GhulamAbbasZafari:
     ask_me_about = ["QGIS plugins", "PostGIS", "Markov chain LULC", "FastAPI + Leaflet"]
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🧭 What I Do
 
-| 🛰️ Earth Observation | 🧠 Machine Learning | 🗄️ Spatial Data Engineering | 🌐 Web GIS |
-|:--|:--|:--|:--|
-| Multi-temporal land cover analysis, LST, NDVI, burn severity | Markov chains, fuzzy logic, DBSCAN clustering | PostGIS, GeoServer (WMS/WFS), GML/XSLT, CRS handling | FastAPI back-ends, Leaflet / OpenLayers / Three.js front-ends |
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><h3>🛰️</h3><b>Earth Observation</b><br/><sub>Multi-temporal land cover analysis, LST, NDVI, burn severity</sub></td>
+<td width="25%" align="center" valign="top"><h3>🧠</h3><b>Machine Learning</b><br/><sub>Markov chains, fuzzy logic, DBSCAN clustering</sub></td>
+<td width="25%" align="center" valign="top"><h3>🗄️</h3><b>Spatial Data Engineering</b><br/><sub>PostGIS, GeoServer (WMS/WFS), GML/XSLT, CRS handling</sub></td>
+<td width="25%" align="center" valign="top"><h3>🌐</h3><b>Web GIS</b><br/><sub>FastAPI back-ends, Leaflet / OpenLayers / Three.js front-ends</sub></td>
+</tr>
+</table>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured Projects
 
@@ -124,7 +116,31 @@ Landsat LST analysis with 30 m land cover, population vulnerability and NBS miti
 </tr>
 </table>
 
----
+<div align="center">
+
+**More live demos**
+
+[![Altimetrica](https://img.shields.io/badge/Altimetrica-live-2e8b57?style=for-the-badge)](https://altimetrica.onrender.com)
+[![GeoVision](https://img.shields.io/badge/GeoVision-live-2e8b57?style=for-the-badge)](https://geovision-frontend-ikof.onrender.com)
+
+<sub>Demos run on Render's free tier, so the first load may take ~30 s to wake up.</sub>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 🔬 Research & Analysis
+
+| | Study | Highlight |
+|:-:|---|---|
+| 🇮🇹 | **MSc Thesis**: Land Cover Dynamics in Italy, 1985–2022 (ESA CCI 300 m + GLC_FCS30D 30 m) | Constrained Markov Chain, 79% accuracy, projection to 2032 |
+| 🇧🇴 | **Bolivia NDVI**: 20-year vegetation time series | Amazon peak NDVI ≈ 0.85 |
+| 🇬🇧 | **UK PM2.5**: 10 km grid sensitivity analysis | ±21% uncertainty; 0.433 µg/m³ reduction scenario |
+| 🇪🇺 | **EuroPovertyMapper**: 327 NUTS-2 regions | 21.1% average risk; clear North–South divide |
+| 🇳🇱 | **Amsterdam Mobility**: road and cycling network | 4,502 km roads, 1,481 km bike, density 0.889 |
+| ✈️ | **Flight Network Analysis**: graph theory + environmental economics | $37M profit, 7.8M kg CO₂ |
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🏗️ How I Build
 
@@ -142,31 +158,7 @@ flowchart LR
     style G fill:#0a3d4a,color:#fff,stroke:none
 ```
 
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zafariabbas68&show_icons=true&bg_color=0a3d4a&title_color=2e8b57&icon_color=2e8b57&text_color=ffffff&border_color=14607a&hide_border=false&include_all_commits=true&count_private=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zafariabbas68&layout=compact&bg_color=0a3d4a&title_color=2e8b57&text_color=ffffff&border_color=14607a&hide_border=false&langs_count=8" alt="top languages" />
-
-</div>
-
----
-
-## 🔬 Research & Analysis
-
-| | Study | Highlight |
-|:-:|---|---|
-| 🇮🇹 | **MSc Thesis**: Land Cover Dynamics in Italy, 1985–2022 (ESA CCI 300 m + GLC_FCS30D 30 m) | Constrained Markov Chain, 79% accuracy, projection to 2032 |
-| 🇧🇴 | **Bolivia NDVI**: 20-year vegetation time series | Amazon peak NDVI ≈ 0.85 |
-| 🇬🇧 | **UK PM2.5**: 10 km grid sensitivity analysis | ±21% uncertainty; 0.433 µg/m³ reduction scenario |
-| 🇪🇺 | **EuroPovertyMapper**: 327 NUTS-2 regions | 21.1% average risk; clear North–South divide |
-| 🇳🇱 | **Amsterdam Mobility**: road and cycling network | 4,502 km roads, 1,481 km bike, density 0.889 |
-| ✈️ | **Flight Network Analysis**: graph theory + environmental economics | $37M profit, 7.8M kg CO₂ |
-
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
@@ -197,7 +189,7 @@ flowchart LR
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🎓 Journey
 
@@ -211,37 +203,25 @@ timeline
     Now       : Building EO and Web GIS platforms
 ```
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🌐 Live Demos
+## 📈 GitHub Stats
 
 <div align="center">
 
-[![GeoIntelliSpace](https://img.shields.io/badge/GeoIntelliSpace-live-2e8b57?style=for-the-badge)](https://geointellispace-platform.onrender.com)
-[![AgriVision](https://img.shields.io/badge/AgriVision_Hub-live-2e8b57?style=for-the-badge)](https://agrivision-frontend.onrender.com)
-[![PCS-View](https://img.shields.io/badge/PCS--View-live-2e8b57?style=for-the-badge)](https://pcs-view.onrender.com)
-[![Altimetrica](https://img.shields.io/badge/Altimetrica-live-2e8b57?style=for-the-badge)](https://altimetrica.onrender.com)
-[![GeoVision](https://img.shields.io/badge/GeoVision-live-2e8b57?style=for-the-badge)](https://geovision-frontend-ikof.onrender.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-live-2e8b57?style=for-the-badge)](https://personal-website-gaz.onrender.com)
-
-<sub>Hosted on Render's free tier, so the first load may take ~30 s to wake up.</sub>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zafariabbas68&show_icons=true&bg_color=0a3d4a&title_color=ff9f1c&icon_color=ff9f1c&text_color=ffffff&border_color=14607a&hide_border=false&include_all_commits=true&count_private=true" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zafariabbas68&layout=compact&bg_color=0a3d4a&title_color=ff9f1c&text_color=ffffff&border_color=14607a&hide_border=false&langs_count=8" alt="top languages" />
 
 </div>
 
----
-
-## 📫 Let's Connect
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-ghalambabas.zafari@gmail.com-0a3d4a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghalambabas.zafari@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ghulam_Abbas_Zafari-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ghulam-abbas-zafari-b94105248)
-[![Portfolio](https://img.shields.io/badge/Portfolio-visit-2e8b57?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-website-gaz.onrender.com)
-
-<br/>
+### 📫 Let's build something that sees the Earth clearly
 
 *Open to collaborations in Earth Observation, environmental monitoring and geospatial software.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2e8b57,50:14607a,100:0a3d4a&section=footer" width="100%" alt="footer" />
+**[ghalambabas.zafari@gmail.com](mailto:ghalambabas.zafari@gmail.com)**
 
 </div>
