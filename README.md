@@ -2,6 +2,8 @@
 
 <img src="assets/hero.svg" width="100%" alt="Ghulam Abbas Zafari: Turning Satellite Pixels Into Decisions" />
 
+<img src="assets/metrics.svg" width="100%" alt="4.8 °C urban–rural heat gap, land cover 1985–2022, 79% model accuracy, 327 NUTS-2 regions" />
+
 <br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ff9f1c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://personal-website-gaz.onrender.com)
@@ -47,83 +49,20 @@ class GhulamAbbasZafari:
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛰️ GeoIntelliSpace
-Geospatial intelligence platform: XML/GML validation, XSLT transformation, PostGIS, GeoServer, Dutch RD New (EPSG:28992).
-
-`PostGIS` `GeoServer` `XSLT` `FastAPI`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/GeoIntelliSpace-PLATFORM) [![Demo](https://img.shields.io/badge/Live_demo-2e8b57?style=flat-square)](https://geointellispace-platform.onrender.com)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔥 Burned Area Detector
-QGIS plugin for wildfire analysis: fuzzy-logic detection, 7-class burn severity, SCL cloud/water masking, batch processing, confusion-matrix validation.
-
-`QGIS` `PyQGIS` `Sentinel-2` `Fuzzy logic`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/Burned-area-detection)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌾 AgriVision Hub
-Crop health monitoring from drone/RGB imagery: GRVI calculation, health classification, async processing, Leaflet maps.
-
-`FastAPI` `Leaflet` `Async` `Docker`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/AgriVision-Hub---Geospatial-Crop-Health-Monitoring-Platform) [![Demo](https://img.shields.io/badge/Live_demo-2e8b57?style=flat-square)](https://agrivision-frontend.onrender.com)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 PCS-View
-Point cloud viewer (Stonex-compatible): LAS / LAZ / E57 / PLY, distance and volume measurement, CAD export.
-
-`Open3D` `Three.js` `Python`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/PCS-View-Point-Cloud-Share-Viewer-) [![Demo](https://img.shields.io/badge/Live_demo-2e8b57?style=flat-square)](https://pcs-view.onrender.com)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏙️ Amsterdam Digital Twin
-Smart-city platform: 3D city model, traffic simulation, air quality, Monte Carlo uncertainty, bootstrap CIs, nature-based-solution prioritisation.
-
-`Python` `Monte Carlo` `3D` `Plotly`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/Amsterdam-Digital-Twin---Smart-City-Platform)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌡️ Urban Heat Island, Lombardy
-Landsat LST analysis with 30 m land cover, population vulnerability and NBS mitigation mapping. Peak urban–rural gap of **4.8 °C** over 238.75 km².
-
-`Landsat` `GEE` `GeoPandas`
-
-[![Repo](https://img.shields.io/badge/Repository-0a3d4a?style=flat-square&logo=github)](https://github.com/zafariabbas68/Urban-Heat-Island-Analysis)
-
-</td>
-</tr>
-</table>
-
 <div align="center">
 
-**More live demos**
+<a href="https://github.com/zafariabbas68/GeoIntelliSpace-PLATFORM"><img src="assets/card-geo.svg" width="49%" alt="GeoIntelliSpace: XML/GML validation, XSLT, PostGIS, GeoServer and Dutch RD New" /></a>
+<a href="https://github.com/zafariabbas68/Burned-area-detection"><img src="assets/card-fire.svg" width="49%" alt="Burned Area Detector: QGIS plugin: fuzzy-logic wildfire detection, 7-class burn severity" /></a>
+<a href="https://github.com/zafariabbas68/AgriVision-Hub---Geospatial-Crop-Health-Monitoring-Platform"><img src="assets/card-agri.svg" width="49%" alt="AgriVision Hub: Crop health from drone/RGB imagery, GRVI and classification" /></a>
+<a href="https://github.com/zafariabbas68/PCS-View-Point-Cloud-Share-Viewer-"><img src="assets/card-pcs.svg" width="49%" alt="PCS-View: Point cloud viewer with distance, volume and CAD export" /></a>
+<a href="https://github.com/zafariabbas68/Amsterdam-Digital-Twin---Smart-City-Platform"><img src="assets/card-city.svg" width="49%" alt="Amsterdam Digital Twin: 3D city model, traffic, air quality, Monte Carlo uncertainty" /></a>
+<a href="https://github.com/zafariabbas68/Urban-Heat-Island-Analysis"><img src="assets/card-heat.svg" width="49%" alt="Urban Heat Island: Lombardy: Landsat LST, vulnerability and nature-based mitigation" /></a>
 
-[![Altimetrica](https://img.shields.io/badge/Altimetrica-live-2e8b57?style=for-the-badge)](https://altimetrica.onrender.com)
-[![GeoVision](https://img.shields.io/badge/GeoVision-live-2e8b57?style=for-the-badge)](https://geovision-frontend-ikof.onrender.com)
+**Try them live**
 
-<sub>Demos run on Render's free tier, so the first load may take ~30 s to wake up.</sub>
+[**GeoIntelliSpace ↗**](https://geointellispace-platform.onrender.com) &nbsp; [**AgriVision Hub ↗**](https://agrivision-frontend.onrender.com) &nbsp; [**PCS-View ↗**](https://pcs-view.onrender.com) &nbsp; [**Altimetrica ↗**](https://altimetrica.onrender.com) &nbsp; [**GeoVision ↗**](https://geovision-frontend-ikof.onrender.com)
+
+<sub>Hosted on Render's free tier: the first load may take ~30 s.</sub>
 
 </div>
 
@@ -162,32 +101,12 @@ flowchart LR
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![GeoServer](https://img.shields.io/badge/GeoServer-2C8E3E?style=flat-square)
-![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=google&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white)
-![GRASS](https://img.shields.io/badge/GRASS_GIS-589632?style=flat-square)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![OpenLayers](https://img.shields.io/badge/OpenLayers-1F6B3E?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Open3D](https://img.shields.io/badge/Open3D-4B8BBE?style=flat-square)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logoColor=black)
-
-</div>
+| | |
+|:--|:--|
+| **Geospatial** | ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white) ![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![GeoServer](https://img.shields.io/badge/GeoServer-2C8E3E?style=flat-square) ![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=google&logoColor=white) ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=pandas&logoColor=white) ![GRASS](https://img.shields.io/badge/GRASS_GIS-589632?style=flat-square) ![Open3D](https://img.shields.io/badge/Open3D-4B8BBE?style=flat-square) |
+| **Back-end & data** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Front-end & maps** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) ![OpenLayers](https://img.shields.io/badge/OpenLayers-1F6B3E?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
+| **Delivery** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logoColor=black) |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -202,17 +121,6 @@ timeline
               : Thesis on Italian land cover dynamics
     Now       : Building EO and Web GIS platforms
 ```
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zafariabbas68&show_icons=true&bg_color=0a3d4a&title_color=ff9f1c&icon_color=ff9f1c&text_color=ffffff&border_color=14607a&hide_border=false&include_all_commits=true&count_private=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zafariabbas68&layout=compact&bg_color=0a3d4a&title_color=ff9f1c&text_color=ffffff&border_color=14607a&hide_border=false&langs_count=8" alt="top languages" />
-
-</div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
